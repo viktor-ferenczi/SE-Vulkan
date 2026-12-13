@@ -37,6 +37,7 @@ PASS malformed config safely defaults to DX11
 PASS external XML entities are rejected
 PASS render-thread failure blames the renderer in the journal and survives a delayed preference save
 PASS healthy startup retains a verified active-session crash sentinel
+PASS missing renderer factory cannot offer a restart
 PASS healthy active Vulkan retry cannot clear its crash sentinel
 PASS healthy renderer disposal clears session sentinel
 PASS post-activation failure preserves crash sentinel through disposal
@@ -55,8 +56,25 @@ PASS a differently named attribute or no attribute is not an opt-in
 PASS a dual-renderer plugin does not hide a genuine DX11 consumer
 PASS DX11 remains selectable with DX11 plugins
 PASS Display reports the startup conflict before saving Vulkan or offering a restart
+PASS a dialog keeps its original inventory result
 PASS a compatible profile still allows the Vulkan restart
+PASS Display preserves startup diagnostics
 PASS a Render11 reference with the DualRenderer opt-in does not fall back to DX11
+PASS unreadable inventory reports the lookup failure
+PASS unavailable hook blocks Vulkan
+PASS cached lazy preload can still switch to Vulkan
+PASS ordinary OK selects DX11 after Early renderer hook is unavailable.
+PASS explicit Vulkan selection explains Early renderer hook is unavailable.
+PASS ordinary OK selects DX11 after Unsupported platform.
+PASS explicit Vulkan selection explains Unsupported platform.
+PASS ordinary OK selects DX11 after Vulkan native failure
+PASS explicit Vulkan selection explains Vulkan native failure
+PASS ordinary OK selects DX11 after Incompatible DX11 graphics plugins: Test
+PASS explicit Vulkan selection explains Incompatible DX11 graphics plugins: Test
+PASS saving DX11 does not erase the startup failure
+PASS recovery does not retry on unrelated display changes
+PASS recovery allows a deliberate retry
+PASS acknowledged retry remains pending
 PASS exclusive fullscreen sizes the window to the selected mode
 PASS borderless covers the monitor instead of the smaller requested mode
 PASS windowed mode keeps the requested client
@@ -75,4 +93,4 @@ PASS installed Interim DotNetCompat assembly is exempt from the DX11 plugin gate
 PASS the installed assembly cannot bypass compatibility checks with unrelated metadata
 PASS real installed compatibility core passes the complete enabled-plugin inventory gate
 PASS genuine DX11 consumers still trigger fallback without falsely reporting DotNetCompat
-77 bootstrap checks passed.
+95 bootstrap checks passed.
