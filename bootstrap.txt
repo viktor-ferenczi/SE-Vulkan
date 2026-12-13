@@ -1,0 +1,78 @@
+PASS legacy Linux window mode callback remains supported
+PASS current Linux window mode callback resolves and receives refresh rate
+PASS unsupported Linux window mode callback remains rejected
+PASS Linux mode forwarders require the pinned nullable/direct parameter contracts
+PASS changed nullable Linux forwarding signature is rejected before activation
+PASS non-void and generic Linux host callbacks cannot satisfy preflight
+PASS vanilla shutdown and installed force-kill signature are accepted
+PASS changed force-kill signature disables Vulkan bootstrap
+PASS existing force-kill type without its prefix is rejected
+PASS required Interim core exemption requires its exact metadata identity
+PASS metadata identity alone cannot exempt a DX11 plugin
+PASS Pulsar legacy ID and repository identity recognize the same verified compatibility core
+PASS incorrect patch namespace cannot satisfy the installed compatibility contract
+PASS Pulsar -Sources registration resolves the repository native library
+PASS missing configuration defaults to DX11
+PASS atomic replacement round trips backend and validation
+PASS old configs default to monitor refresh and interpolation
+PASS exclusive fullscreen preference survives configuration copy
+PASS exclusive fullscreen preference round trips
+PASS uncapped and interpolation preferences round trip
+PASS exclusive fullscreen is offered only for Vulkan on Windows when fullscreen is listed
+PASS exclusive dropdown stores the game's Fullscreen mode
+PASS DX11 hides exclusive fullscreen and shows regular Fullscreen
+PASS atomic save leaves no temporary files
+PASS first startup crash keeps Vulkan and consumes the journal
+PASS second startup crash falls back to DX11 and raises the prompt
+PASS first fingerprint is recorded against the fallback
+PASS unchanged environment keeps the fallback
+PASS driver or plugin change releases the fallback
+PASS untraced in-session crashes prompt without falling back
+PASS game-attributed crashes never count against Vulkan
+PASS journal round trips fault attribution on one line
+PASS legacy generation-only journal reads as an unverified startup
+PASS explicit retry clears recovery and advances generation
+PASS successful validation removes startup marker
+PASS malformed config safely defaults to DX11
+PASS external XML entities are rejected
+PASS render-thread failure blames the renderer in the journal and survives a delayed preference save
+PASS healthy startup retains a verified active-session crash sentinel
+PASS healthy active Vulkan retry cannot clear its crash sentinel
+PASS healthy renderer disposal clears session sentinel
+PASS post-activation failure preserves crash sentinel through disposal
+PASS a later game crash cannot clear the renderer's blame
+PASS a crash without frames from this plugin is the game's
+PASS a crash with frames from this plugin is the renderer's
+PASS orderly shutdown after a game-attributed fault clears the sentinel
+PASS unaccepted draft does not commit
+PASS OK without resolution change commits
+PASS pending resolution confirmation does not commit
+PASS resolution rejection and timeout discard selection
+PASS accepted resolution commits on immediate close
+PASS Cancel or Escape never commits
+PASS [assembly: SEVulkan.DualRenderer] marks a dual-renderer pack
+PASS a differently named attribute or no attribute is not an opt-in
+PASS a dual-renderer plugin does not hide a genuine DX11 consumer
+PASS DX11 remains selectable with DX11 plugins
+PASS Display reports the startup conflict before saving Vulkan or offering a restart
+PASS a compatible profile still allows the Vulkan restart
+PASS a Render11 reference with the DualRenderer opt-in does not fall back to DX11
+PASS exclusive fullscreen sizes the window to the selected mode
+PASS borderless covers the monitor instead of the smaller requested mode
+PASS windowed mode keeps the requested client
+PASS presentation follows the live window client
+PASS selected resolution is the presentation fallback before a client extent is available
+PASS Pulsar Finish defers runtime hooks until platform initialization
+PASS installed startup matches pinned IL fingerprint
+PASS original assembly accepts Vulkan factory prepatch
+PASS instruction count and both null paths preserved
+PASS one DX11 construction replaced with stack-compatible factory call
+PASS patched assembly writes valid Cecil image
+PASS prepatch stamp is idempotent
+PASS changed game or conflicting prepatch keeps original DX11 construction
+PASS installed DotNetCompat really references Render11 and exercises the compatibility exemption
+PASS installed Interim DotNetCompat assembly is exempt from the DX11 plugin gate
+PASS the installed assembly cannot bypass compatibility checks with unrelated metadata
+PASS real installed compatibility core passes the complete enabled-plugin inventory gate
+PASS genuine DX11 consumers still trigger fallback without falsely reporting DotNetCompat
+77 bootstrap checks passed.
