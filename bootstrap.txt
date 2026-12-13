@@ -79,6 +79,8 @@ PASS ordinary OK selects DX11 after Incompatible DX11 graphics plugins: Test
 PASS explicit Vulkan selection explains Incompatible DX11 graphics plugins: Test
 PASS saving DX11 does not erase the startup failure
 PASS choosing DX11 recovery while Vulkan is active requires a restart
+PASS confirming a resolution change during Vulkan does not prompt again for scheduled DX11 recovery
+PASS the saved Vulkan preference and next-launch DX11 recovery both survive Display OK
 PASS DX11 recovery waits for an explicit retry
 PASS recovery does not retry on unrelated display changes
 PASS recovery allows a deliberate retry
@@ -104,4 +106,4 @@ PASS installed Interim DotNetCompat assembly is exempt from the DX11 plugin gate
 PASS the installed assembly cannot bypass compatibility checks with unrelated metadata
 PASS real installed compatibility core passes the complete enabled-plugin inventory gate
 PASS genuine DX11 consumers still trigger fallback without falsely reporting DotNetCompat
-106 bootstrap checks passed.
+108 bootstrap checks passed.
